@@ -56,17 +56,11 @@ The script processes the dataset, trains the model, then evaluates performance u
 
 ---
 
-## 📂 Project Structure
+## How to Run the Project
 
-
----
-
-## 🚀 How to Run the Project
-
-### Install Dependencies
+## Install Dependencies
 Install the required Python packages:
 
-```bash
 pip install numpy pandas matplotlib scikit-learn seaborn
 
 ### Run the Script
